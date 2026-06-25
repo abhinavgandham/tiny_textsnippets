@@ -1,0 +1,16 @@
+{{< core/modal }}
+    {{$title}}{{#str}} pickasnippet, tiny_textsnippets {{/str}}{{/title}}
+    {{$body}}
+        <style>
+            .tiny_textsnippets_snippet:hover {
+                background-color: #007bff;
+                color: #fff;
+            }
+        </style>
+        <ul class="list-group">
+        {{#snippets}}
+            <li class="list-group-item tiny_textsnippets_snippet" role="button" data-id="{{id}}">{{label}}</li>
+        {{/snippets}}
+        </ul>
+    {{/body}}
+{{/ core/modal }}
